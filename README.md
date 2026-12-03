@@ -19,12 +19,12 @@
 
 I am a Data Science and Research Engineer committed to shipping real, scalable, production systems — not just prototypes and exploratory notebooks. My work bridges **empirical deep learning**, **generative AI verification**, **quantum-classical optimization**, and **cloud-native full-stack microservices**.
 
-Currently pursuing my **MSc in Data Science at CHRIST University, Bengaluru**, where I serve as **President of the Quantum Club**, coordinating student researchers in quantum circuit design, QAOA formulations, and NISQ-era algorithms.
+Currently pursuing my **MSc in Data Science at CHRIST University, Bengaluru**, where I serve as an **ML Research Assistant** in the Department of Computer Science and **Head / President of the Quantum Club** (150+ members), establishing the university's first Quantum Computing Seminar (500+ participants) and coordinating research in quantum circuit design, QAOA formulations, and NISQ-era algorithms.
 
 ```
 BCA / Data Analytics  ──►  Data Science Internship (Prodigy InfoTech)
-                       ──►  MSc Data Science, CHRIST University
-                       ──►  President, CHRIST Quantum Computing Club
+                       ──►  MSc Data Science & ML Research Assistant, CHRIST University
+                       ──►  Head / President, CHRIST Quantum Club (150+ members)
                        ──►  Frontier AI · TDA · Quantum ML · Distributed Systems
 ```
 
@@ -185,6 +185,20 @@ Features a Command Palette (⌘K), deterministic visual cryptographic color iden
 *Production-quality CLI harness for mastering GitHub workflows, CI/CD, and open-source contribution.*  
 Features an interactive CLI harness built with Python 3.10+ (Typer & Rich), 80+ unit and integration test suite, and complete multi-OS GitHub Actions CI/CD matrix.  
 `Python 3.10+` `Typer` `Pytest` `GitHub Actions` `CI/CD` `DevOps`
+
+---
+
+### 🌊 [SynStream AI](https://github.com/thrilokmanjunath/SynStream-AI)
+*AI-driven synthetic customer behaviour simulation platform for privacy-preserving e-commerce analytics.*  
+Combines state-transition Markov chains with recurrent deep learning to synthesize realistic, sequence-dependent browsing, cart, and checkout logs in CSV, JSON, and SQL formats without exposing real user identifiers.  
+`Python` `Generative AI` `Data Simulation` `Markov Chains` `Deep Learning`
+
+---
+
+### 📡 [Wi-Fi CSI-Based HAR](https://github.com/thrilokmanjunath/WIFI_CSI_based_HAR)
+*Privacy-preserving Human Activity Recognition (HAR) using Wi-Fi Channel State Information.*  
+Eliminates invasive cameras and wearables by modeling temporal Wi-Fi signal perturbations with PyTorch LSTM networks.  
+`Python` `PyTorch` `LSTM` `Deep Learning` `Signal Processing`
 
 ---
 
