@@ -12,21 +12,21 @@
 
   <text x="30" y="95" class="text">Python</text>
   <rect x="200" y="80" width="500" height="20" class="bar-bg"/>
-  <rect x="200" y="80" width="232" height="20" class="bar-fg"/>
-  <text x="720" y="95" class="text">46%</text>
+  <rect x="200" y="80" width="241" height="20" class="bar-fg"/>
+  <text x="720" y="95" class="text">48%</text>
 
   <text x="30" y="135" class="text">Jupyter Notebook</text>
   <rect x="200" y="120" width="500" height="20" class="bar-bg"/>
-  <rect x="200" y="120" width="160" height="20" class="bar-fg"/>
-  <text x="720" y="135" class="text">32%</text>
+  <rect x="200" y="120" width="155" height="20" class="bar-fg"/>
+  <text x="720" y="135" class="text">31%</text>
 
   <text x="30" y="175" class="text">TypeScript</text>
   <rect x="200" y="160" width="500" height="20" class="bar-bg"/>
-  <rect x="200" y="160" width="71" height="20" class="bar-fg"/>
-  <text x="720" y="175" class="text">14%</text>
+  <rect x="200" y="160" width="68" height="20" class="bar-fg"/>
+  <text x="720" y="175" class="text">13%</text>
 
   <text x="30" y="215" class="text">HTML</text>
   <rect x="200" y="200" width="500" height="20" class="bar-bg"/>
-  <rect x="200" y="200" width="35" height="20" class="bar-fg"/>
-  <text x="720" y="215" class="text">7%</text>
+  <rect x="200" y="200" width="34" height="20" class="bar-fg"/>
+  <text x="720" y="215" class="text">6%</text>
 </svg>
